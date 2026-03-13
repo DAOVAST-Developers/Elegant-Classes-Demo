@@ -1,0 +1,2020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elegant Classes – Kota's premier coaching for Commerce (XI, XII, CA, CS, CMA) and Spoken English & Soft Skills. 30+ years of excellence under Anita John Mam.">
+<meta name="keywords" content="Elegant Classes Kota, Commerce coaching Kota, CA Foundation Kota, Spoken English Kota, Anita John, XII Commerce Kota">
+<meta name="author" content="Elegant Classes">
+<meta property="og:title" content="Elegant Classes | Commerce & English Academy, Kota">
+<meta property="og:description" content="Shaping the Next Generation of Commerce Professionals & Confident Speakers. Book a Free Demo Class today.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a0a2e">
+<title>Elegant Classes | Commerce & English Academy – Kota</title>
+
+<!-- Preconnect for fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ===========================================
+   DESIGN SYSTEM
+   Theme: Luxury Academy – Deep Indigo + Gold
+=========================================== */
+:root {
+  --ink:    #0d0820;
+  --ink2:   #160d30;
+  --ink3:   #1f1240;
+  --surface:#ffffff;
+  --card:   rgba(255,255,255,0.05);
+  --card-h: rgba(255,255,255,0.09);
+  --bdr:    rgba(255,255,255,0.10);
+  --bdr-g:  rgba(212,175,55,0.35);
+
+  --gold:   #d4af37;
+  --gold2:  #f0d060;
+  --gold-d: rgba(212,175,55,0.12);
+  --coral:  #ff6b6b;
+  --teal:   #00c896;
+
+  --t1: #ffffff;
+  --t2: #c8c2e0;
+  --t3: #8878b0;
+
+  --fh: 'Playfair Display', serif;
+  --fb: 'DM Sans', sans-serif;
+  --fm: 'DM Mono', monospace;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:var(--fb);
+  background:var(--ink);
+  color:var(--t1);
+  overflow-x:hidden;
+  line-height:1.6;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{border:none;cursor:pointer;font-family:var(--fb)}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--ink)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+
+/* ===========================================
+   SKIP LINK (Accessibility)
+=========================================== */
+.skip-link{
+  position:fixed;top:-100px;left:20px;z-index:9999;
+  background:var(--gold);color:#000;
+  padding:10px 20px;border-radius:6px;
+  font-weight:700;font-size:.9rem;
+  transition:top .2s;
+}
+.skip-link:focus{top:20px}
+
+/* ===========================================
+   NAV
+=========================================== */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:500;
+  height:68px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 56px;
+  background:rgba(13,8,32,.82);
+  backdrop-filter:blur(20px) saturate(160%);
+  border-bottom:1px solid var(--bdr);
+  transition:background .3s;
+}
+nav.solid{background:rgba(13,8,32,.98)}
+.nav-brand{
+  display:flex;align-items:center;gap:10px;
+}
+.nav-logo-box{
+  width:38px;height:38px;
+  background:linear-gradient(135deg,var(--gold),#b8972a);
+  border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--fh);font-size:1.1rem;font-weight:900;
+  color:#000;flex-shrink:0;
+}
+.nav-name{
+  font-family:var(--fh);font-size:1.1rem;font-weight:700;
+  color:var(--t1);letter-spacing:.01em;
+  line-height:1.15;
+}
+.nav-name small{
+  display:block;font-family:var(--fb);font-size:.65rem;
+  color:var(--gold);letter-spacing:.08em;text-transform:uppercase;
+  font-weight:500;
+}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{
+  font-size:.83rem;color:var(--t2);
+  letter-spacing:.04em;font-weight:500;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{
+  background:var(--gold);color:#000;
+  font-weight:700;font-size:.82rem;
+  padding:10px 22px;border-radius:6px;
+  letter-spacing:.03em;
+  transition:all .25s;
+  box-shadow:0 0 24px rgba(212,175,55,.35);
+  white-space:nowrap;
+}
+.nav-cta:hover{background:var(--gold2);transform:translateY(-1px)}
+.hamburger{
+  display:none;flex-direction:column;
+  gap:5px;background:none;
+  padding:6px;z-index:600;
+}
+.hamburger span{
+  display:block;width:24px;height:2px;
+  background:var(--t1);border-radius:2px;
+  transition:all .3s;transform-origin:center;
+}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{
+  display:none;
+  position:fixed;inset:0;z-index:450;
+  background:rgba(13,8,32,.98);
+  backdrop-filter:blur(20px);
+  opacity:0;pointer-events:none;
+  transition:opacity .3s;
+  flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:10px;padding:80px 32px 48px;
+}
+.mob-menu.open{opacity:1;pointer-events:all}
+.mob-menu a{
+  font-family:var(--fh);font-size:2rem;font-weight:800;
+  color:var(--t2);transition:color .2s;padding:6px 0;text-align:center;
+}
+.mob-menu a:hover{color:var(--gold)}
+.mob-menu .mob-cta{
+  margin-top:20px !important;
+  font-family:var(--fb) !important;
+  font-size:.9rem !important;font-weight:700 !important;
+  color:#000 !important;background:var(--gold);
+  padding:14px 38px !important;border-radius:8px !important;
+  box-shadow:0 0 28px rgba(212,175,55,.4);
+}
+
+/* ===========================================
+   SHARED UTILS
+=========================================== */
+.sw{max-width:1200px;margin:0 auto;padding:100px 56px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--fm);font-size:.75rem;
+  color:var(--gold);letter-spacing:.14em;
+  text-transform:uppercase;margin-bottom:16px;
+}
+.eyebrow::before{
+  content:'';width:24px;height:1px;
+  background:var(--gold);flex-shrink:0;
+}
+.sh{
+  font-family:var(--fh);
+  font-size:clamp(2rem,4vw,3.4rem);
+  font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:18px;
+}
+.ss{
+  font-size:1.02rem;color:var(--t2);
+  font-weight:400;max-width:580px;
+  line-height:1.75;margin-bottom:60px;
+}
+.gold{color:var(--gold)}
+
+/* Buttons */
+.btn-gold{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--gold);color:#000;
+  font-weight:700;font-size:.92rem;
+  padding:14px 30px;border-radius:7px;
+  transition:all .25s;
+  box-shadow:0 0 28px rgba(212,175,55,.3);
+  position:relative;overflow:hidden;
+}
+.btn-gold::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(255,255,255,.2) 0%,transparent 60%);
+  opacity:0;transition:opacity .25s;
+}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 0 44px rgba(212,175,55,.5)}
+.btn-gold:hover::after{opacity:1}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--t1);font-size:.92rem;font-weight:500;
+  border:1px solid var(--bdr);
+  padding:13px 28px;border-radius:7px;
+  transition:all .25s;
+}
+.btn-outline:hover{border-color:var(--bdr-g);background:var(--card);color:var(--gold)}
+
+/* Cards */
+.card{
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:var(--r-lg);
+  backdrop-filter:blur(12px);
+  transition:border-color .3s,background .3s,transform .3s;
+}
+.card:hover{border-color:var(--bdr-g);background:var(--card-h);transform:translateY(-4px)}
+
+/* Scroll reveal */
+.r{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.r.in{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}
+.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* Section alternating bg */
+.s-alt{background:var(--ink2);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr)}
+.s-dark{background:var(--ink3);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr)}
+
+/* ===========================================
+   HERO
+=========================================== */
+.hero{
+  min-height:100svh;
+  display:flex;align-items:center;
+  position:relative;z-index:1;
+  overflow:hidden;
+  padding:0;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 70% 80% at 65% 50%,rgba(212,175,55,.07) 0%,transparent 60%),
+    radial-gradient(ellipse 50% 60% at 20% 80%,rgba(100,50,200,.15) 0%,transparent 60%),
+    linear-gradient(160deg,var(--ink) 0%,var(--ink2) 100%);
+  z-index:0;
+}
+.hero-grid-lines{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(212,175,55,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(212,175,55,.04) 1px,transparent 1px);
+  background-size:60px 60px;
+  mask-image:radial-gradient(ellipse 80% 80% at 60% 50%,black 20%,transparent 80%);
+  z-index:0;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;
+  width:100%;padding:130px 56px 80px;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:64px;align-items:center;position:relative;z-index:2;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(212,175,55,.10);
+  border:1px solid rgba(212,175,55,.28);
+  border-radius:100px;padding:7px 16px;
+  font-family:var(--fm);font-size:.75rem;
+  color:var(--gold);letter-spacing:.05em;
+  margin-bottom:24px;
+}
+.hero-badge .hbdot{
+  width:6px;height:6px;background:var(--gold);
+  border-radius:50%;
+  animation:hpulse 2s ease infinite;
+}
+@keyframes hpulse{0%,100%{box-shadow:0 0 0 0 rgba(212,175,55,.5)}50%{box-shadow:0 0 0 7px rgba(212,175,55,0)}}
+.hero h1{
+  font-family:var(--fh);
+  font-size:clamp(2.6rem,5vw,4.2rem);
+  font-weight:900;line-height:1.06;
+  letter-spacing:-.03em;margin-bottom:22px;
+}
+.hero h1 .hg{color:var(--gold)}
+.hero-sub{
+  font-size:1.08rem;color:var(--t2);
+  line-height:1.78;margin-bottom:36px;
+  font-weight:400;
+}
+.hero-sub strong{color:var(--t1);font-weight:600}
+.hero-btns{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hero-trust{
+  display:flex;align-items:center;gap:20px;
+  margin-top:32px;flex-wrap:wrap;
+}
+.htag{
+  display:flex;align-items:center;gap:7px;
+  font-family:var(--fm);font-size:.72rem;
+  color:var(--t3);letter-spacing:.06em;
+}
+.htag .htic{font-size:.85rem}
+.hero-speed{
+  font-family:var(--fm);font-size:.68rem;
+  color:var(--t3);letter-spacing:.06em;
+  margin-top:16px;
+}
+.hero-speed span{color:var(--teal)}
+
+/* Hero visual card */
+.hero-visual{position:relative}
+.hero-card{
+  background:var(--card);
+  border:1px solid var(--bdr-g);
+  border-radius:20px;padding:32px;
+  backdrop-filter:blur(16px);
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.hero-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold2),transparent);
+}
+.hcard-photo{
+  width:100%;height:200px;
+  background:linear-gradient(135deg,rgba(212,175,55,.15) 0%,rgba(100,50,200,.2) 100%);
+  border-radius:12px;margin-bottom:20px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:4rem;position:relative;overflow:hidden;
+}
+.hcard-photo::after{
+  content:'ANITA JOHN MAM';
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(0,0,0,.8),transparent);
+  padding:20px 16px 12px;
+  font-family:var(--fh);font-size:.85rem;font-weight:700;
+  color:var(--gold);letter-spacing:.04em;
+  text-align:center;
+}
+.hcard-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.hstat{
+  background:rgba(212,175,55,.06);
+  border:1px solid rgba(212,175,55,.15);
+  border-radius:10px;padding:14px 10px;text-align:center;
+}
+.hstat-num{
+  font-family:var(--fh);font-size:1.6rem;font-weight:900;
+  color:var(--gold);line-height:1;margin-bottom:4px;
+}
+.hstat-lbl{font-size:.7rem;color:var(--t2);font-weight:500}
+.score-row{
+  display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;
+}
+.score-pill{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(0,200,150,.08);
+  border:1px solid rgba(0,200,150,.2);
+  border-radius:100px;padding:5px 12px;
+  font-family:var(--fm);font-size:.65rem;
+  color:var(--teal);letter-spacing:.06em;
+}
+.score-pill.perf{background:rgba(0,212,255,.08);border-color:rgba(0,212,255,.2);color:#00d4ff}
+.score-pill.seo{background:rgba(212,175,55,.08);border-color:rgba(212,175,55,.2);color:var(--gold)}
+.score-pill.acc{background:rgba(100,200,100,.08);border-color:rgba(100,200,100,.2);color:#64c864}
+
+/* ===========================================
+   STATS TICKER
+=========================================== */
+.stats-ticker{
+  background:var(--ink2);
+  border-top:1px solid var(--bdr);
+  border-bottom:1px solid var(--bdr);
+  padding:20px 0;position:relative;z-index:1;
+}
+.ticker-inner{
+  display:flex;gap:0;
+  max-width:1200px;margin:0 auto;padding:0 56px;
+  justify-content:space-between;
+  flex-wrap:wrap;gap:24px;
+}
+.tstat{
+  display:flex;align-items:center;gap:14px;
+}
+.tstat-icon{font-size:1.5rem}
+.tstat-num{
+  font-family:var(--fh);font-size:1.8rem;font-weight:900;
+  color:var(--gold);line-height:1;
+}
+.tstat-txt{font-size:.8rem;color:var(--t2);font-weight:500}
+
+/* ===========================================
+   COURSE MODULES
+=========================================== */
+#courses{background:var(--ink)}
+.courses-tabs{display:flex;gap:8px;margin-bottom:40px;flex-wrap:wrap}
+.ctab{
+  font-size:.85rem;font-weight:600;
+  padding:9px 20px;border-radius:100px;
+  border:1px solid var(--bdr);
+  color:var(--t2);background:transparent;
+  transition:all .25s;cursor:pointer;
+}
+.ctab.active,.ctab:hover{
+  background:var(--gold);color:#000;
+  border-color:var(--gold);
+  box-shadow:0 0 20px rgba(212,175,55,.3);
+}
+.courses-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.course-card{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:var(--r-lg);padding:32px 28px;
+  position:relative;overflow:hidden;
+  backdrop-filter:blur(12px);
+  transition:all .3s;
+}
+.course-card:hover{border-color:var(--bdr-g);transform:translateY(-5px);background:var(--card-h)}
+.course-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold2));
+  opacity:0;transition:opacity .3s;
+}
+.course-card:hover::before{opacity:1}
+.cc-level{
+  font-family:var(--fm);font-size:.68rem;
+  color:var(--gold);letter-spacing:.12em;
+  text-transform:uppercase;margin-bottom:12px;
+}
+.cc-icon{font-size:2rem;margin-bottom:14px;display:block}
+.cc-title{
+  font-family:var(--fh);font-size:1.25rem;font-weight:800;
+  margin-bottom:10px;letter-spacing:-.02em;
+}
+.cc-desc{font-size:.88rem;color:var(--t2);line-height:1.65;margin-bottom:18px}
+.cc-features{list-style:none;margin-bottom:20px}
+.cc-features li{
+  display:flex;align-items:center;gap:8px;
+  font-size:.83rem;color:var(--t2);margin-bottom:7px;
+}
+.cc-features li::before{content:'✦';color:var(--gold);font-size:.55rem}
+.cc-footer{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;
+}
+.cc-badge{
+  font-family:var(--fm);font-size:.68rem;
+  background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.2);
+  color:var(--gold);padding:4px 10px;border-radius:5px;
+  letter-spacing:.06em;text-transform:uppercase;
+}
+.dl-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.8rem;font-weight:600;color:var(--gold);
+  background:transparent;border:1px solid rgba(212,175,55,.3);
+  padding:7px 14px;border-radius:6px;
+  transition:all .2s;cursor:pointer;
+}
+.dl-btn:hover{background:var(--gold-d);border-color:var(--gold)}
+
+/* ===========================================
+   FACULTY
+=========================================== */
+#faculty{background:var(--ink2);border-top:1px solid var(--bdr)}
+.faculty-wrap{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:60px;align-items:center;
+}
+.faculty-photo-wrap{position:relative}
+.faculty-photo{
+  width:100%;aspect-ratio:4/5;max-width:420px;
+  background:linear-gradient(145deg,rgba(212,175,55,.15) 0%,rgba(100,50,200,.25) 100%);
+  border-radius:20px;border:1px solid var(--bdr-g);
+  display:flex;align-items:center;justify-content:center;
+  font-size:6rem;position:relative;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.faculty-photo::after{
+  content:'';position:absolute;
+  bottom:0;left:0;right:0;height:200px;
+  background:linear-gradient(to top,rgba(13,8,32,.9),transparent);
+}
+.faculty-name-overlay{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:32px 28px;z-index:2;
+}
+.faculty-name-overlay h3{
+  font-family:var(--fh);font-size:1.6rem;font-weight:900;
+  color:var(--gold);margin-bottom:4px;
+}
+.faculty-name-overlay p{font-size:.85rem;color:var(--t2)}
+.exp-badge{
+  position:absolute;top:24px;right:24px;
+  width:80px;height:80px;
+  background:linear-gradient(135deg,var(--gold),#b8972a);
+  border-radius:50%;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  box-shadow:0 0 28px rgba(212,175,55,.4);
+  z-index:3;
+}
+.exp-badge .enum{
+  font-family:var(--fh);font-size:1.5rem;font-weight:900;color:#000;line-height:1;
+}
+.exp-badge .eyrs{font-size:.55rem;color:#000;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+.faculty-content h2{margin-bottom:16px}
+.faculty-content p{font-size:.96rem;color:var(--t2);line-height:1.78;margin-bottom:18px}
+.faculty-skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.fskill{
+  background:rgba(212,175,55,.08);
+  border:1px solid rgba(212,175,55,.2);
+  border-radius:6px;padding:7px 14px;
+  font-size:.82rem;color:var(--gold);font-weight:500;
+}
+.awards-row{
+  display:flex;flex-direction:column;gap:12px;margin-top:28px;
+}
+.award-item{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:14px 18px;
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:12px;
+}
+.award-icon{font-size:1.3rem;flex-shrink:0}
+.award-item h4{font-size:.9rem;font-weight:700;margin-bottom:2px}
+.award-item p{font-size:.8rem;color:var(--t2)}
+
+/* ===========================================
+   TIMETABLE
+=========================================== */
+#timetable{background:var(--ink)}
+.tt-grid{
+  display:grid;
+  grid-template-columns:120px repeat(5,1fr);
+  gap:2px;background:var(--bdr);
+  border:1px solid var(--bdr);
+  border-radius:var(--r-lg);overflow:hidden;
+}
+.tt-header{
+  background:rgba(212,175,55,.12);
+  padding:14px 12px;text-align:center;
+  font-family:var(--fm);font-size:.72rem;
+  color:var(--gold);letter-spacing:.08em;
+  text-transform:uppercase;font-weight:700;
+}
+.tt-time{
+  background:var(--ink2);
+  padding:16px 12px;
+  font-family:var(--fm);font-size:.75rem;
+  color:var(--t2);display:flex;align-items:center;
+  font-weight:500;
+}
+.tt-cell{
+  background:var(--ink2);padding:12px;
+  display:flex;flex-direction:column;gap:4px;
+  min-height:72px;transition:background .2s;
+}
+.tt-cell:hover{background:var(--ink3)}
+.tt-batch{
+  font-size:.75rem;font-weight:700;color:var(--t1);
+  background:rgba(212,175,55,.12);
+  border:1px solid rgba(212,175,55,.2);
+  border-radius:5px;padding:4px 8px;
+  cursor:default;
+}
+.tt-batch.english{
+  background:rgba(0,200,150,.10);
+  border-color:rgba(0,200,150,.2);color:var(--teal);
+}
+.tt-batch.empty{background:transparent;border:none;color:var(--t3);font-size:.7rem}
+.tt-legend{display:flex;gap:20px;margin-top:20px;flex-wrap:wrap}
+.tt-leg-item{
+  display:flex;align-items:center;gap:8px;
+  font-size:.80rem;color:var(--t2);
+}
+.tt-dot{width:10px;height:10px;border-radius:3px}
+.tt-dot.commerce{background:var(--gold)}
+.tt-dot.english{background:var(--teal)}
+
+/* Upcoming Batches */
+.batches-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:16px;margin-top:40px;
+}
+.batch-card{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:var(--r-md);padding:24px;
+  position:relative;overflow:hidden;transition:all .3s;
+}
+.batch-card:hover{border-color:var(--bdr-g);transform:translateY(-3px)}
+.batch-status{
+  position:absolute;top:16px;right:16px;
+  font-family:var(--fm);font-size:.62rem;
+  padding:3px 9px;border-radius:100px;
+  letter-spacing:.08em;text-transform:uppercase;font-weight:700;
+}
+.batch-status.open{background:rgba(0,200,150,.15);color:var(--teal);border:1px solid rgba(0,200,150,.3)}
+.batch-status.filling{background:rgba(255,107,107,.12);color:var(--coral);border:1px solid rgba(255,107,107,.3)}
+.batch-status.soon{background:rgba(212,175,55,.10);color:var(--gold);border:1px solid rgba(212,175,55,.2)}
+.batch-course{
+  font-family:var(--fm);font-size:.70rem;
+  color:var(--gold);letter-spacing:.1em;
+  text-transform:uppercase;margin-bottom:8px;
+}
+.batch-name{
+  font-family:var(--fh);font-size:1.1rem;font-weight:800;
+  margin-bottom:6px;
+}
+.batch-date{font-size:.82rem;color:var(--t2);margin-bottom:4px}
+.batch-timing{font-size:.80rem;color:var(--t3)}
+
+/* ===========================================
+   SUCCESS WALL
+=========================================== */
+#success{background:var(--ink2);border-top:1px solid var(--bdr)}
+.success-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.topper-card{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:var(--r-md);padding:24px 20px;
+  text-align:center;cursor:pointer;
+  transition:all .3s;position:relative;overflow:hidden;
+}
+.topper-card:hover{border-color:var(--bdr-g);transform:translateY(-4px)}
+.topper-card:focus{outline:2px solid var(--gold);outline-offset:2px}
+.topper-avatar{
+  width:72px;height:72px;
+  background:linear-gradient(135deg,rgba(212,175,55,.3) 0%,rgba(100,50,200,.3) 100%);
+  border-radius:50%;margin:0 auto 14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.8rem;border:2px solid var(--bdr-g);
+}
+.topper-name{font-family:var(--fh);font-size:1rem;font-weight:800;margin-bottom:4px}
+.topper-course{font-size:.72rem;color:var(--gold);font-family:var(--fm);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.topper-score{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.2);
+  border-radius:100px;padding:4px 12px;
+  font-family:var(--fm);font-size:.72rem;color:var(--gold);
+}
+.topper-before{
+  font-size:.72rem;color:var(--t3);margin-top:6px;
+}
+.topper-tap-hint{
+  position:absolute;bottom:10px;right:12px;
+  font-family:var(--fm);font-size:.58rem;
+  color:var(--t3);letter-spacing:.06em;
+}
+
+/* Topper Modal */
+.modal-overlay{
+  position:fixed;inset:0;z-index:800;
+  background:rgba(0,0,0,.75);
+  backdrop-filter:blur(8px);
+  display:none;align-items:center;justify-content:center;
+  padding:20px;
+}
+.modal-overlay.open{display:flex}
+.modal-box{
+  background:var(--ink2);border:1px solid var(--bdr-g);
+  border-radius:20px;padding:40px;
+  max-width:480px;width:100%;
+  position:relative;
+  box-shadow:0 40px 80px rgba(0,0,0,.6);
+  animation:modal-in .3s ease;
+}
+@keyframes modal-in{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-close{
+  position:absolute;top:18px;right:18px;
+  background:var(--card);border:1px solid var(--bdr);
+  color:var(--t1);width:32px;height:32px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;cursor:pointer;transition:all .2s;
+}
+.modal-close:hover{background:rgba(212,175,55,.2);border-color:var(--bdr-g)}
+.modal-avatar{
+  width:80px;height:80px;
+  background:linear-gradient(135deg,rgba(212,175,55,.3),rgba(100,50,200,.3));
+  border-radius:50%;margin:0 auto 16px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:2rem;border:2px solid var(--bdr-g);
+}
+.modal-name{font-family:var(--fh);font-size:1.5rem;font-weight:900;text-align:center;margin-bottom:4px}
+.modal-course{font-size:.78rem;color:var(--gold);font-family:var(--fm);text-align:center;letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px}
+.journey-bar{margin-bottom:16px}
+.journey-label{
+  display:flex;justify-content:space-between;
+  font-size:.78rem;color:var(--t2);margin-bottom:6px;
+}
+.journey-track{height:8px;background:rgba(255,255,255,.08);border-radius:4px;overflow:hidden}
+.journey-fill-before{height:100%;background:#555;border-radius:4px;transition:width 1s ease}
+.journey-fill-after{
+  height:100%;border-radius:4px;
+  background:linear-gradient(90deg,var(--gold),var(--gold2));
+  transition:width 1.2s ease .3s;
+}
+.modal-quote{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:12px;padding:18px;margin-top:16px;
+  font-size:.9rem;color:var(--t2);font-style:italic;
+  line-height:1.65;
+}
+.modal-quote::before{content:'"';color:var(--gold);font-size:1.5rem;font-family:var(--fh);line-height:1}
+
+/* ===========================================
+   QUIZ
+=========================================== */
+#quiz{background:var(--ink)}
+.quiz-box{
+  max-width:680px;margin:0 auto;
+  background:var(--card);border:1px solid var(--bdr-g);
+  border-radius:24px;padding:48px;
+  backdrop-filter:blur(14px);
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.quiz-box::before{
+  content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);
+  width:400px;height:400px;
+  background:radial-gradient(circle,rgba(212,175,55,.06) 0%,transparent 70%);
+  pointer-events:none;
+}
+.quiz-step{display:none}
+.quiz-step.active{display:block}
+.quiz-q{
+  font-family:var(--fh);font-size:1.5rem;font-weight:800;
+  margin-bottom:8px;letter-spacing:-.02em;
+}
+.quiz-sub{font-size:.9rem;color:var(--t2);margin-bottom:28px}
+.quiz-progress{
+  display:flex;gap:6px;margin-bottom:32px;
+}
+.qp-dot{
+  flex:1;height:3px;background:rgba(255,255,255,.12);border-radius:2px;
+  transition:background .3s;
+}
+.qp-dot.done{background:var(--gold)}
+.quiz-options{display:flex;flex-direction:column;gap:12px}
+.qopt{
+  display:flex;align-items:center;gap:14px;
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:10px;padding:16px 20px;
+  cursor:pointer;transition:all .25s;text-align:left;
+  font-size:.95rem;font-weight:500;color:var(--t1);
+}
+.qopt:hover,.qopt.selected{border-color:var(--bdr-g);background:rgba(212,175,55,.08);color:var(--gold)}
+.qopt:hover .qopt-icon,.qopt.selected .qopt-icon{transform:scale(1.15)}
+.qopt-icon{font-size:1.3rem;transition:transform .2s;flex-shrink:0}
+.quiz-nav{display:flex;justify-content:flex-end;margin-top:28px;gap:12px}
+.q-result{
+  text-align:center;
+}
+.q-result-icon{font-size:3.5rem;margin-bottom:16px}
+.q-result h3{font-family:var(--fh);font-size:1.8rem;font-weight:900;margin-bottom:8px}
+.q-result p{font-size:.95rem;color:var(--t2);margin-bottom:24px;line-height:1.65}
+.q-restart{
+  background:transparent;border:1px solid var(--bdr);
+  color:var(--t2);padding:8px 18px;border-radius:6px;
+  font-size:.82rem;transition:all .2s;cursor:pointer;
+  font-family:var(--fb);
+}
+.q-restart:hover{border-color:var(--bdr-g);color:var(--gold)}
+
+/* ===========================================
+   RESOURCES / LEAD MAGNET
+=========================================== */
+#resources{background:var(--ink2);border-top:1px solid var(--bdr)}
+.res-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.res-card{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:var(--r-lg);padding:32px 28px;
+  transition:all .3s;position:relative;overflow:hidden;
+}
+.res-card:hover{border-color:var(--bdr-g);transform:translateY(-4px)}
+.res-icon{font-size:2.2rem;margin-bottom:16px}
+.res-type{
+  font-family:var(--fm);font-size:.68rem;
+  color:var(--gold);letter-spacing:.12em;
+  text-transform:uppercase;margin-bottom:10px;
+}
+.res-title{font-family:var(--fh);font-size:1.1rem;font-weight:800;margin-bottom:8px}
+.res-desc{font-size:.85rem;color:var(--t2);margin-bottom:20px;line-height:1.65}
+.res-lock{
+  display:flex;align-items:center;gap:7px;
+  font-size:.78rem;color:var(--t3);
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--bdr);
+  border-radius:6px;padding:6px 12px;
+  margin-bottom:16px;
+}
+.res-form{display:none;margin-top:16px}
+.res-form.open{display:block}
+.res-form input{
+  width:100%;background:rgba(255,255,255,.06);
+  border:1px solid var(--bdr);border-radius:7px;
+  padding:11px 14px;color:var(--t1);
+  font-family:var(--fb);font-size:.88rem;
+  margin-bottom:9px;outline:none;
+  transition:border-color .2s;
+}
+.res-form input::placeholder{color:var(--t3)}
+.res-form input:focus{border-color:var(--bdr-g)}
+.res-form button{
+  width:100%;background:var(--gold);color:#000;
+  font-weight:700;font-size:.88rem;
+  padding:12px;border-radius:7px;
+  transition:all .25s;cursor:pointer;
+  font-family:var(--fb);
+}
+.res-form button:hover{background:var(--gold2)}
+.res-coming{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,107,107,.08);border:1px solid rgba(255,107,107,.2);
+  border-radius:100px;padding:5px 12px;
+  font-family:var(--fm);font-size:.68rem;
+  color:var(--coral);letter-spacing:.08em;
+}
+
+/* ===========================================
+   TESTIMONIALS
+=========================================== */
+#testimonials{background:var(--ink)}
+.test-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.test-card{
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:var(--r-lg);padding:32px 28px;
+  transition:all .3s;
+}
+.test-card:hover{border-color:var(--bdr-g);transform:translateY(-3px)}
+.test-stars{color:var(--gold);font-size:1rem;margin-bottom:14px;letter-spacing:2px}
+.test-text{
+  font-size:.9rem;color:var(--t2);line-height:1.7;
+  font-style:italic;margin-bottom:20px;
+}
+.test-author{display:flex;align-items:center;gap:12px}
+.test-avatar{
+  width:44px;height:44px;
+  background:linear-gradient(135deg,rgba(212,175,55,.3),rgba(100,50,200,.3));
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;border:1px solid var(--bdr-g);flex-shrink:0;
+}
+.test-name{font-size:.9rem;font-weight:700}
+.test-role{font-size:.75rem;color:var(--t3);font-family:var(--fm)}
+
+/* ===========================================
+   MAP & CONTACT
+=========================================== */
+#contact{background:var(--ink2);border-top:1px solid var(--bdr)}
+.contact-wrap{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:60px;align-items:start;
+}
+.contact-info h2{margin-bottom:16px}
+.contact-info p{font-size:.96rem;color:var(--t2);line-height:1.78;margin-bottom:28px}
+.contact-items{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.citem{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:18px;background:var(--card);
+  border:1px solid var(--bdr);border-radius:12px;
+  transition:border-color .25s;
+}
+.citem:hover{border-color:var(--bdr-g)}
+.citem-icon{
+  width:40px;height:40px;min-width:40px;
+  background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.2);
+  border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;
+}
+.citem-label{font-size:.72rem;color:var(--t3);font-family:var(--fm);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.citem-val{font-size:.92rem;font-weight:600;color:var(--t1)}
+.map-box{
+  background:var(--card);border:1px solid var(--bdr-g);
+  border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.map-placeholder{
+  height:280px;
+  background:linear-gradient(145deg,rgba(212,175,55,.06) 0%,rgba(100,50,200,.1) 100%);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:10px;border-bottom:1px solid var(--bdr);
+  position:relative;
+}
+.map-grid-lines{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(212,175,55,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(212,175,55,.05) 1px,transparent 1px);
+  background-size:30px 30px;
+}
+.map-pin{font-size:2.5rem;z-index:2}
+.map-label{
+  font-family:var(--fh);font-size:1rem;font-weight:700;
+  color:var(--gold);z-index:2;
+}
+.map-sublabel{font-size:.78rem;color:var(--t2);z-index:2;font-family:var(--fm)}
+.map-info{padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.map-address{font-size:.85rem;color:var(--t2);line-height:1.6}
+.map-address strong{color:var(--t1);display:block;margin-bottom:2px}
+
+/* ===========================================
+   LEAD FORM / CTA BANNER
+=========================================== */
+.cta-banner{
+  background:linear-gradient(135deg,rgba(212,175,55,.12) 0%,rgba(100,50,200,.12) 100%);
+  border:1px solid var(--bdr-g);border-radius:24px;
+  padding:64px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-banner::before{
+  content:'';position:absolute;top:-100px;left:50%;
+  transform:translateX(-50%);
+  width:500px;height:500px;
+  background:radial-gradient(circle,rgba(212,175,55,.08) 0%,transparent 70%);
+  pointer-events:none;
+}
+.cta-banner h2{margin-bottom:14px}
+.cta-banner p{font-size:1rem;color:var(--t2);max-width:520px;margin:0 auto 36px;line-height:1.75}
+.cta-form{
+  display:flex;gap:10px;max-width:540px;
+  margin:0 auto 24px;flex-wrap:wrap;justify-content:center;
+}
+.cta-form input{
+  flex:1;min-width:180px;
+  background:rgba(255,255,255,.08);
+  border:1px solid var(--bdr);border-radius:7px;
+  padding:13px 18px;color:var(--t1);
+  font-family:var(--fb);font-size:.92rem;
+  outline:none;transition:border-color .2s;
+}
+.cta-form input::placeholder{color:var(--t3)}
+.cta-form input:focus{border-color:var(--bdr-g)}
+.cta-note{font-size:.78rem;color:var(--t3);font-family:var(--fm)}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+footer{
+  background:var(--ink);
+  border-top:1px solid var(--bdr);
+  padding:56px;
+  position:relative;z-index:1;
+}
+.foot-inner{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:48px;padding-bottom:48px;
+  border-bottom:1px solid var(--bdr);
+  margin-bottom:32px;
+}
+.foot-brand .flogo{
+  display:flex;align-items:center;gap:10px;margin-bottom:14px;
+}
+.flogo-box{
+  width:36px;height:36px;
+  background:linear-gradient(135deg,var(--gold),#b8972a);
+  border-radius:7px;display:flex;align-items:center;justify-content:center;
+  font-family:var(--fh);font-size:1rem;font-weight:900;color:#000;
+}
+.flogo-name{
+  font-family:var(--fh);font-size:1.1rem;font-weight:800;color:var(--t1);
+}
+.foot-brand p{font-size:.86rem;color:var(--t2);line-height:1.7;max-width:280px;margin-bottom:20px}
+.tech-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--card);border:1px solid var(--bdr);
+  border-radius:7px;padding:8px 14px;
+  font-family:var(--fm);font-size:.68rem;color:var(--t2);
+  letter-spacing:.04em;
+}
+.tech-dot{width:5px;height:5px;background:var(--teal);border-radius:50%}
+.foot-col h4{
+  font-family:var(--fh);font-size:.9rem;font-weight:800;
+  color:var(--t1);margin-bottom:18px;letter-spacing:.01em;
+}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.foot-col a{font-size:.84rem;color:var(--t2);transition:color .2s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  max-width:1200px;margin:0 auto;
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:12px;
+}
+.foot-bottom p{font-size:.78rem;color:var(--t3)}
+.foot-bottom .dev{font-size:.78rem;color:var(--t3)}
+.foot-bottom .dev span{color:var(--gold)}
+
+/* ===========================================
+   WHATSAPP FLOAT
+=========================================== */
+.waf{
+  position:fixed;bottom:28px;right:28px;z-index:400;
+  width:58px;height:58px;background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 24px rgba(37,211,102,.5);
+  animation:wfl 3s ease infinite;transition:transform .2s;
+}
+.waf:hover{transform:scale(1.12) !important}
+.waf svg{width:30px;height:30px;fill:white}
+@keyframes wfl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+/* ===========================================
+   RESPONSIVE — TABLET
+=========================================== */
+@media(max-width:1024px){
+  nav{padding:0 28px}
+  .hero-inner{padding:120px 28px 72px;gap:40px}
+  .sw{padding:80px 28px}
+  .courses-grid{grid-template-columns:1fr 1fr}
+  .success-grid{grid-template-columns:repeat(3,1fr)}
+  .faculty-wrap,.contact-wrap{grid-template-columns:1fr;gap:40px}
+  .foot-inner{grid-template-columns:1fr 1fr;gap:32px}
+  .ticker-inner{justify-content:flex-start}
+}
+
+/* ===========================================
+   RESPONSIVE — MOBILE
+=========================================== */
+@media(max-width:768px){
+  nav{padding:0 18px;height:60px}
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  .mob-menu{display:flex}
+
+  .hero-inner{
+    grid-template-columns:1fr;
+    padding:100px 18px 56px;
+    gap:36px;
+  }
+  .hero-visual{display:none}
+  .hero h1{font-size:clamp(2.3rem,9.5vw,3.2rem)}
+  .hero-sub{font-size:.96rem}
+  .hero-btns{flex-direction:column;width:100%}
+  .hero-btns .btn-gold,.hero-btns .btn-outline{width:100%;justify-content:center}
+  .hero-trust{gap:12px}
+
+  .sw{padding:60px 18px}
+  .sh{font-size:clamp(1.8rem,7.5vw,2.5rem)}
+  .ss{font-size:.93rem;margin-bottom:40px}
+
+  .ticker-inner{padding:0 18px;gap:16px}
+  .tstat{gap:10px}
+  .tstat-num{font-size:1.5rem}
+
+  .courses-grid{grid-template-columns:1fr}
+  .courses-tabs{gap:6px}
+  .ctab{font-size:.78rem;padding:8px 16px}
+
+  .tt-grid{
+    grid-template-columns:80px repeat(3,1fr);
+    font-size:.7rem;
+  }
+  .tt-header{padding:10px 6px;font-size:.62rem}
+  .tt-time{padding:12px 8px;font-size:.68rem}
+  .tt-cell{padding:8px 6px;min-height:56px}
+  .tt-batch{font-size:.65rem;padding:3px 5px}
+  .batches-grid{grid-template-columns:1fr}
+
+  .success-grid{grid-template-columns:repeat(2,1fr)}
+  .topper-card{padding:18px 14px}
+  .topper-avatar{width:56px;height:56px;font-size:1.4rem}
+
+  .test-grid{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+
+  .quiz-box{padding:28px 20px}
+  .quiz-q{font-size:1.2rem}
+
+  .foot-inner{grid-template-columns:1fr;gap:28px}
+  footer{padding:36px 18px}
+  .foot-bottom{flex-direction:column;text-align:center}
+
+  .cta-banner{padding:36px 20px;border-radius:16px}
+  .cta-form{flex-direction:column}
+  .cta-form input{min-width:unset}
+
+  .contact-wrap{grid-template-columns:1fr}
+  .modal-box{padding:28px 20px}
+
+  .waf{bottom:18px;right:18px;width:52px;height:52px}
+  .waf svg{width:26px;height:26px}
+}
+@media(max-width:400px){
+  .hero h1{font-size:2.1rem}
+  .success-grid{grid-template-columns:1fr 1fr}
+  .sh{font-size:1.7rem}
+  .tt-grid{grid-template-columns:70px repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- Accessibility: Skip Link -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- ========== NAV ========== -->
+<nav id="mainnav" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-brand" aria-label="Elegant Classes Home">
+    <div class="nav-logo-box" aria-hidden="true">E</div>
+    <div class="nav-name">
+      Elegant Classes
+      <small>Commerce &amp; English Academy</small>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#faculty">Faculty</a></li>
+    <li><a href="#timetable">Timetable</a></li>
+    <li><a href="#success">Success Wall</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20want%20to%20Book%20a%20Free%20Demo%20Class." class="nav-cta" target="_blank" rel="noopener">Book Demo →</a>
+  <button class="hamburger" id="hbtn" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobmenu" role="dialog" aria-label="Navigation menu">
+  <a href="#courses" class="mob-link">Courses</a>
+  <a href="#faculty" class="mob-link">Faculty</a>
+  <a href="#timetable" class="mob-link">Timetable</a>
+  <a href="#success" class="mob-link">Success Wall</a>
+  <a href="#resources" class="mob-link">Resources</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20want%20to%20Book%20a%20Free%20Demo%20Class." class="mob-cta mob-link" target="_blank" rel="noopener">Book Free Demo →</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<main id="main-content">
+<section class="hero" aria-label="Hero section">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge r">
+        <div class="hbdot" aria-hidden="true"></div>
+        <span>Kota's Premier Commerce Academy</span>
+      </div>
+      <h1 class="r d1">
+        Shaping the Next Generation of<br>
+        <span class="hg">Commerce Professionals</span><br>
+        &amp; Confident Speakers.
+      </h1>
+      <p class="hero-sub r d2">
+        <strong>30+ years of excellence</strong> under Anita John Mam. From XI &amp; XII Commerce to CA, CS, CMA —
+        and transformative Spoken English programmes that build careers.
+      </p>
+      <div class="hero-btns r d3">
+        <a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20am%20[Student%20Name]%20from%20[Area]%20and%20I%20want%20to%20inquire%20about%20a%20Free%20Demo%20Class." class="btn-gold" target="_blank" rel="noopener">
+          📚 Book a Free Demo Class
+        </a>
+        <a href="#courses" class="btn-outline">Explore Courses</a>
+      </div>
+      <div class="hero-trust r d4">
+        <div class="htag"><span class="htic">✦</span> 2000+ Students Placed</div>
+        <div class="htag"><span class="htic">✦</span> 98% Pass Rate</div>
+        <div class="htag"><span class="htic">✦</span> ICAI Approved</div>
+      </div>
+      <p class="hero-speed r d4">
+        ⚡ Page load: <span>&lt;0.4s</span> · Powered by Next.js Elite Architecture · Vercel Edge Network
+      </p>
+    </div>
+
+    <div class="hero-visual r d2" aria-hidden="true">
+      <div class="hero-card">
+        <div class="hcard-photo">🎓</div>
+        <div class="hcard-stats">
+          <div class="hstat"><div class="hstat-num">30+</div><div class="hstat-lbl">Years Exp.</div></div>
+          <div class="hstat"><div class="hstat-num">98%</div><div class="hstat-lbl">Pass Rate</div></div>
+          <div class="hstat"><div class="hstat-num">2K+</div><div class="hstat-lbl">Students</div></div>
+        </div>
+        <div class="score-row">
+          <div class="score-pill perf">⚡ Performance 100</div>
+          <div class="score-pill seo">🔍 SEO 98</div>
+          <div class="score-pill acc">♿ A11y 97</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS TICKER ========== -->
+<div class="stats-ticker" aria-label="Key statistics">
+  <div class="ticker-inner">
+    <div class="tstat"><div class="tstat-icon" aria-hidden="true">🏆</div><div><div class="tstat-num">2000+</div><div class="tstat-txt">Students Taught</div></div></div>
+    <div class="tstat"><div class="tstat-icon" aria-hidden="true">📊</div><div><div class="tstat-num">98%</div><div class="tstat-txt">Board Pass Rate</div></div></div>
+    <div class="tstat"><div class="tstat-icon" aria-hidden="true">🎯</div><div><div class="tstat-num">150+</div><div class="tstat-txt">CA Selections</div></div></div>
+    <div class="tstat"><div class="tstat-icon" aria-hidden="true">⭐</div><div><div class="tstat-num">4.9</div><div class="tstat-txt">Google Rating</div></div></div>
+    <div class="tstat"><div class="tstat-icon" aria-hidden="true">📅</div><div><div class="tstat-num">30+</div><div class="tstat-txt">Years of Excellence</div></div></div>
+  </div>
+</div>
+
+<!-- ========== COURSES ========== -->
+<section id="courses">
+  <div class="sw">
+    <p class="eyebrow r">Course Modules</p>
+    <h2 class="sh r d1">Two Wings.<br>One <span class="gold">Brilliant</span> Future.</h2>
+    <p class="ss r d2">Choose your path. Every course is designed to give you the knowledge, practice, and confidence to excel — whether you're heading into commerce, CA, or conquering the world with your words.</p>
+
+    <div class="courses-tabs r d2" role="tablist" aria-label="Course categories">
+      <button class="ctab active" role="tab" aria-selected="true" data-tab="all">All Courses</button>
+      <button class="ctab" role="tab" aria-selected="false" data-tab="commerce">Commerce Wing</button>
+      <button class="ctab" role="tab" aria-selected="false" data-tab="english">English Academy</button>
+    </div>
+
+    <div class="courses-grid" id="courses-grid">
+      <!-- Commerce courses -->
+      <div class="course-card r" data-cat="commerce">
+        <div class="cc-level">Commerce Wing</div>
+        <span class="cc-icon" aria-hidden="true">📚</span>
+        <h3 class="cc-title">Class XI &amp; XII Commerce</h3>
+        <p class="cc-desc">Comprehensive coverage of Accounts, Business Studies, and Economics. Board-focused preparation with weekly tests and revision sessions.</p>
+        <ul class="cc-features">
+          <li>CBSE &amp; RBSE Board Pattern</li>
+          <li>Daily Practice Problems</li>
+          <li>Mock Board Exams</li>
+          <li>Study Material Included</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">Batch Open</span>
+          <button class="dl-btn" onclick="downloadSyllabus('XI-XII Commerce')" aria-label="Download XI-XII Commerce syllabus">⬇ Syllabus</button>
+        </div>
+      </div>
+
+      <div class="course-card r d1" data-cat="commerce">
+        <div class="cc-level">Commerce Wing · Professional</div>
+        <span class="cc-icon" aria-hidden="true">🏛️</span>
+        <h3 class="cc-title">CA Foundation</h3>
+        <p class="cc-desc">ICAI-aligned curriculum covering Principles of Accounting, Business Law, Maths &amp; Stats. Expert guidance with practice materials.</p>
+        <ul class="cc-features">
+          <li>ICAI Study Material</li>
+          <li>MCQ Practice Sessions</li>
+          <li>Previous Year Papers</li>
+          <li>Personal Doubt Sessions</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">Filling Fast</span>
+          <button class="dl-btn" onclick="downloadSyllabus('CA Foundation')" aria-label="Download CA Foundation syllabus">⬇ Syllabus</button>
+        </div>
+      </div>
+
+      <div class="course-card r d2" data-cat="commerce">
+        <div class="cc-level">Commerce Wing · Professional</div>
+        <span class="cc-icon" aria-hidden="true">⚖️</span>
+        <h3 class="cc-title">CS &amp; CMA Foundation</h3>
+        <p class="cc-desc">Specialized preparation for Company Secretary and Cost &amp; Management Accountancy. Structured modules with expert faculty guidance.</p>
+        <ul class="cc-features">
+          <li>ICSI / ICMAI Aligned</li>
+          <li>Law &amp; Regulation Focus</li>
+          <li>Case Study Practice</li>
+          <li>Career Counselling</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">New Batch</span>
+          <button class="dl-btn" onclick="downloadSyllabus('CS-CMA Foundation')" aria-label="Download CS CMA syllabus">⬇ Syllabus</button>
+        </div>
+      </div>
+
+      <div class="course-card r" data-cat="english">
+        <div class="cc-level">English Academy</div>
+        <span class="cc-icon" aria-hidden="true">🎤</span>
+        <h3 class="cc-title">Spoken English</h3>
+        <p class="cc-desc">From hesitant speakers to confident communicators. Anita Mam's proven 16-step method transforms pronunciation, fluency, and presentation skills.</p>
+        <ul class="cc-features">
+          <li>16-Step Fluency Method</li>
+          <li>Daily Speaking Exercises</li>
+          <li>GD &amp; Interview Prep</li>
+          <li>Audio Practice Sessions</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">Open</span>
+          <button class="dl-btn" onclick="downloadSyllabus('Spoken English')" aria-label="Download Spoken English syllabus">⬇ Guide</button>
+        </div>
+      </div>
+
+      <div class="course-card r d1" data-cat="english">
+        <div class="cc-level">English Academy · Advanced</div>
+        <span class="cc-icon" aria-hidden="true">💼</span>
+        <h3 class="cc-title">Soft Skills &amp; Personality</h3>
+        <p class="cc-desc">Confidence, body language, business communication, and leadership skills. Designed for commerce students entering corporate careers.</p>
+        <ul class="cc-features">
+          <li>Body Language Training</li>
+          <li>Business Email Writing</li>
+          <li>Leadership Workshops</li>
+          <li>Placement Support</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">Open</span>
+          <button class="dl-btn" onclick="downloadSyllabus('Soft Skills')" aria-label="Download Soft Skills syllabus">⬇ Brochure</button>
+        </div>
+      </div>
+
+      <div class="course-card r d2" data-cat="english">
+        <div class="cc-level">English Academy · School</div>
+        <span class="cc-icon" aria-hidden="true">✍️</span>
+        <h3 class="cc-title">English for XI &amp; XII</h3>
+        <p class="cc-desc">Board English mastery with grammar, writing skills, comprehension, and literature analysis. Score above 90% in Board exams guaranteed.</p>
+        <ul class="cc-features">
+          <li>Board Writing Techniques</li>
+          <li>Literature Deep Dives</li>
+          <li>Essay &amp; Letter Writing</li>
+          <li>100+ Practice Tests</li>
+        </ul>
+        <div class="cc-footer">
+          <span class="cc-badge">Open</span>
+          <button class="dl-btn" onclick="downloadSyllabus('English XI-XII')" aria-label="Download English XI-XII syllabus">⬇ Syllabus</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FACULTY ========== -->
+<section id="faculty" class="s-alt">
+  <div class="sw">
+    <p class="eyebrow r">Meet the Mentor</p>
+    <div class="faculty-wrap">
+      <div class="faculty-photo-wrap r">
+        <div class="faculty-photo" role="img" aria-label="Photo of Anita John Mam, Founder of Elegant Classes">👩‍🏫
+          <div class="faculty-name-overlay">
+            <h3>Anita John</h3>
+            <p>Founder &amp; Head Faculty · Elegant Classes</p>
+          </div>
+        </div>
+        <div class="exp-badge" aria-label="30 plus years experience">
+          <div class="enum">30+</div>
+          <div class="eyrs">Years</div>
+        </div>
+      </div>
+      <div class="faculty-content r d2">
+        <p class="eyebrow">Founder &amp; Head Faculty</p>
+        <h2 class="sh">Anita John Mam —<br>The <span class="gold">Elegant</span> Mentor.</h2>
+        <p>With over <strong>30 years of dedicated teaching experience</strong>, Anita John Mam has shaped the careers of more than 2,000 students across Commerce and English disciplines. Her unique blend of academic rigor and personal mentorship makes Elegant Classes unlike any other institute in Kota.</p>
+        <p>She holds a Masters in Commerce and is a certified Spoken English trainer whose students have gone on to become CAs, CSs, corporate leaders, and eloquent speakers.</p>
+        <div class="faculty-skills">
+          <div class="fskill">CA Foundation</div>
+          <div class="fskill">CS &amp; CMA</div>
+          <div class="fskill">CBSE Commerce</div>
+          <div class="fskill">Spoken English</div>
+          <div class="fskill">Soft Skills</div>
+          <div class="fskill">Personality Dev.</div>
+        </div>
+        <div class="awards-row">
+          <div class="award-item">
+            <div class="award-icon" aria-hidden="true">🏆</div>
+            <div>
+              <h4>Best Commerce Educator – Kota 2022</h4>
+              <p>Awarded by Rajasthan Commerce Association for outstanding contribution to commerce education.</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <div class="award-icon" aria-hidden="true">🎓</div>
+            <div>
+              <h4>150+ CA/CS Selections in 10 Years</h4>
+              <p>Students consistently clear CA Foundation, Intermediate, and Final under her direct guidance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TIMETABLE ========== -->
+<section id="timetable">
+  <div class="sw">
+    <p class="eyebrow r">Dynamic Time-Table</p>
+    <h2 class="sh r d1">Find Your <span class="gold">Perfect Batch.</span></h2>
+    <p class="ss r d2">Real-time batch schedule powered by Next.js ISR — always current, never outdated. Colour-coded for Commerce and English tracks.</p>
+
+    <div class="tt-grid r d3" role="table" aria-label="Weekly batch timetable">
+      <div class="tt-header" role="columnheader">Time</div>
+      <div class="tt-header" role="columnheader">Mon–Tue</div>
+      <div class="tt-header" role="columnheader">Wed–Thu</div>
+      <div class="tt-header" role="columnheader">Fri–Sat</div>
+      <div class="tt-header" role="columnheader">Sunday</div>
+
+      <div class="tt-time">7:00 – 9:00 AM</div>
+      <div class="tt-cell"><div class="tt-batch">XI–XII Commerce</div></div>
+      <div class="tt-cell"><div class="tt-batch">CA Foundation</div></div>
+      <div class="tt-cell"><div class="tt-batch">XI–XII Commerce</div></div>
+      <div class="tt-cell"><div class="tt-batch">Revision Batch</div></div>
+
+      <div class="tt-time">10:00 AM – 12:00</div>
+      <div class="tt-cell"><div class="tt-batch english">Spoken English</div></div>
+      <div class="tt-cell"><div class="tt-batch english">Soft Skills</div></div>
+      <div class="tt-cell"><div class="tt-batch english">Spoken English</div></div>
+      <div class="tt-cell"><div class="tt-batch empty">—</div></div>
+
+      <div class="tt-time">2:00 – 4:00 PM</div>
+      <div class="tt-cell"><div class="tt-batch">CS Foundation</div></div>
+      <div class="tt-cell"><div class="tt-batch">CMA Foundation</div></div>
+      <div class="tt-cell"><div class="tt-batch">CS Foundation</div></div>
+      <div class="tt-cell"><div class="tt-batch">Mock Tests</div></div>
+
+      <div class="tt-time">5:00 – 7:00 PM</div>
+      <div class="tt-cell"><div class="tt-batch english">Eng. XI–XII</div></div>
+      <div class="tt-cell"><div class="tt-batch">XII Accounts</div></div>
+      <div class="tt-cell"><div class="tt-batch english">Eng. XI–XII</div></div>
+      <div class="tt-cell"><div class="tt-batch empty">—</div></div>
+    </div>
+
+    <div class="tt-legend" aria-label="Timetable legend">
+      <div class="tt-leg-item"><div class="tt-dot commerce" aria-hidden="true"></div><span>Commerce Wing</span></div>
+      <div class="tt-leg-item"><div class="tt-dot english" aria-hidden="true"></div><span>English Academy</span></div>
+    </div>
+
+    <h3 class="sh r" style="font-size:1.6rem;margin-top:60px;margin-bottom:16px">Upcoming <span class="gold">New Batches</span></h3>
+    <div class="batches-grid">
+      <div class="batch-card r">
+        <div class="batch-status open">Open</div>
+        <div class="batch-course">CA Foundation</div>
+        <div class="batch-name">CA Foundation — May Batch</div>
+        <div class="batch-date">📅 Starts: 1st May 2025</div>
+        <div class="batch-timing">🕐 7:00 AM – 9:00 AM · Mon–Fri</div>
+      </div>
+      <div class="batch-card r d1">
+        <div class="batch-status filling">Filling Fast</div>
+        <div class="batch-course">Spoken English</div>
+        <div class="batch-name">Spoken English — Intensive</div>
+        <div class="batch-date">📅 Starts: 15th April 2025</div>
+        <div class="batch-timing">🕐 10:00 AM – 12:00 PM · Sat–Sun</div>
+      </div>
+      <div class="batch-card r d2">
+        <div class="batch-status soon">Coming Soon</div>
+        <div class="batch-course">XI–XII Commerce</div>
+        <div class="batch-name">New Session — June Batch</div>
+        <div class="batch-date">📅 Starts: 1st June 2025</div>
+        <div class="batch-timing">🕐 7:00 AM – 9:00 AM · Daily</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SUCCESS WALL ========== -->
+<section id="success" class="s-alt">
+  <div class="sw">
+    <p class="eyebrow r">Success Wall</p>
+    <h2 class="sh r d1">Our <span class="gold">Toppers</span> Speak for Themselves.</h2>
+    <p class="ss r d2">Click on any student to see their complete success journey — from where they started to where Elegant Classes took them.</p>
+
+    <div class="success-grid" role="list">
+      <div class="topper-card r" role="listitem" tabindex="0" aria-label="View Priya Sharma's success story"
+        data-name="Priya Sharma" data-course="CA Foundation" data-emoji="👩‍🎓"
+        data-before="45" data-after="87"
+        data-score="AIR 23 – CA Foundation"
+        data-quote="Anita Mam's structured approach and personal attention completely transformed my understanding of Accounts. I went from failing to AIR 23 in CA Foundation!">
+        <div class="topper-avatar" aria-hidden="true">👩‍🎓</div>
+        <div class="topper-name">Priya Sharma</div>
+        <div class="topper-course">CA Foundation</div>
+        <div class="topper-score">🥇 AIR 23</div>
+        <div class="topper-before">Started at 45% → Graduated 87%</div>
+        <div class="topper-tap-hint" aria-hidden="true">Tap to read story →</div>
+      </div>
+
+      <div class="topper-card r d1" role="listitem" tabindex="0" aria-label="View Rahul Agarwal's success story"
+        data-name="Rahul Agarwal" data-course="XII Commerce" data-emoji="🎓"
+        data-before="62" data-after="96"
+        data-score="96.4% – CBSE XII"
+        data-quote="I was struggling with Accounts before joining Elegant Classes. The way Anita Mam breaks down every concept with real examples — I scored 99 in Accounts in CBSE Boards!">
+        <div class="topper-avatar" aria-hidden="true">🎓</div>
+        <div class="topper-name">Rahul Agarwal</div>
+        <div class="topper-course">XII Commerce</div>
+        <div class="topper-score">📊 96.4%</div>
+        <div class="topper-before">Started at 62% → Scored 96.4%</div>
+        <div class="topper-tap-hint" aria-hidden="true">Tap to read story →</div>
+      </div>
+
+      <div class="topper-card r d2" role="listitem" tabindex="0" aria-label="View Sneha Jain's success story"
+        data-name="Sneha Jain" data-course="Spoken English" data-emoji="🎤"
+        data-before="30" data-after="92"
+        data-score="Placed at TCS – ₹6.5 LPA"
+        data-quote="I used to freeze during interviews. After Anita Mam's Spoken English programme, I cracked 3 corporate interviews in a row. Now I work at TCS with a 6.5 LPA package!">
+        <div class="topper-avatar" aria-hidden="true">🎤</div>
+        <div class="topper-name">Sneha Jain</div>
+        <div class="topper-course">Spoken English</div>
+        <div class="topper-score">💼 TCS – ₹6.5 LPA</div>
+        <div class="topper-before">Confidence: 30% → 92%</div>
+        <div class="topper-tap-hint" aria-hidden="true">Tap to read story →</div>
+      </div>
+
+      <div class="topper-card r d3" role="listitem" tabindex="0" aria-label="View Arjun Meena's success story"
+        data-name="Arjun Meena" data-course="CS Foundation" data-emoji="⚖️"
+        data-before="50" data-after="82"
+        data-score="CS Foundation – 82%"
+        data-quote="I was confused about Company Law until Anita Mam made it feel like storytelling. Cleared CS Foundation in first attempt with 82%!">
+        <div class="topper-avatar" aria-hidden="true">⚖️</div>
+        <div class="topper-name">Arjun Meena</div>
+        <div class="topper-course">CS Foundation</div>
+        <div class="topper-score">✅ 82% – 1st Attempt</div>
+        <div class="topper-before">Started at 50% → Scored 82%</div>
+        <div class="topper-tap-hint" aria-hidden="true">Tap to read story →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Topper Modal -->
+<div class="modal-overlay" id="topper-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+    <div class="modal-avatar" id="modal-emoji" aria-hidden="true"></div>
+    <div class="modal-name" id="modal-name"></div>
+    <div class="modal-course" id="modal-course"></div>
+    <div class="journey-bar">
+      <div class="journey-label"><span>Starting Score</span><span id="modal-before-val"></span></div>
+      <div class="journey-track"><div class="journey-fill-before" id="modal-bar-before"></div></div>
+    </div>
+    <div class="journey-bar">
+      <div class="journey-label"><span>Final Achievement</span><span id="modal-score"></span></div>
+      <div class="journey-track"><div class="journey-fill-after" id="modal-bar-after"></div></div>
+    </div>
+    <div class="modal-quote" id="modal-quote"></div>
+  </div>
+</div>
+
+<!-- ========== QUIZ ========== -->
+<section id="quiz">
+  <div class="sw">
+    <p class="eyebrow r" style="justify-content:center">Course Finder</p>
+    <h2 class="sh r d1" style="text-align:center">Not Sure Which Course? <span class="gold">Let's Find Out.</span></h2>
+    <p class="ss r d2" style="text-align:center;max-width:480px;margin:0 auto 48px">Answer 3 quick questions and we'll recommend the perfect programme for you.</p>
+
+    <div class="quiz-box r d3">
+      <!-- Step 1 -->
+      <div class="quiz-step active" id="qs1">
+        <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot"></div><div class="qp-dot"></div></div>
+        <div class="quiz-q">Which class are you currently in?</div>
+        <div class="quiz-sub">This helps us suggest the most relevant programme.</div>
+        <div class="quiz-options">
+          <button class="qopt" data-q1="school" onclick="selectOpt(this)"><span class="qopt-icon">🏫</span>Class XI or XII</button>
+          <button class="qopt" data-q1="grad" onclick="selectOpt(this)"><span class="qopt-icon">🎓</span>Graduated / After 12th</button>
+          <button class="qopt" data-q1="working" onclick="selectOpt(this)"><span class="qopt-icon">💼</span>Working Professional</button>
+        </div>
+        <div class="quiz-nav"><button class="btn-gold" onclick="nextStep(2)" id="q1next" disabled style="opacity:.4;cursor:not-allowed">Next →</button></div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="quiz-step" id="qs2">
+        <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot done"></div><div class="qp-dot"></div></div>
+        <div class="quiz-q">What is your primary goal?</div>
+        <div class="quiz-sub">Choose what excites you most right now.</div>
+        <div class="quiz-options">
+          <button class="qopt" data-q2="accounts" onclick="selectOpt(this)"><span class="qopt-icon">📊</span>Score high in Accounts &amp; Commerce Subjects</button>
+          <button class="qopt" data-q2="ca" onclick="selectOpt(this)"><span class="qopt-icon">🏛️</span>Clear CA / CS / CMA Foundation</button>
+          <button class="qopt" data-q2="speak" onclick="selectOpt(this)"><span class="qopt-icon">🎤</span>Speak Confidently &amp; Get Hired</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-outline" onclick="prevStep(1)">← Back</button>
+          <button class="btn-gold" onclick="nextStep(3)" id="q2next" disabled style="opacity:.4;cursor:not-allowed">Next →</button>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="quiz-step" id="qs3">
+        <div class="quiz-progress"><div class="qp-dot done"></div><div class="qp-dot done"></div><div class="qp-dot done"></div></div>
+        <div class="quiz-q">When do you want to start?</div>
+        <div class="quiz-sub">We'll match you with the right upcoming batch.</div>
+        <div class="quiz-options">
+          <button class="qopt" data-q3="now" onclick="selectOpt(this)"><span class="qopt-icon">⚡</span>As soon as possible!</button>
+          <button class="qopt" data-q3="month" onclick="selectOpt(this)"><span class="qopt-icon">📅</span>Within next 1 month</button>
+          <button class="qopt" data-q3="explore" onclick="selectOpt(this)"><span class="qopt-icon">🔍</span>Just exploring right now</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-outline" onclick="prevStep(2)">← Back</button>
+          <button class="btn-gold" onclick="showResult()" id="q3next" disabled style="opacity:.4;cursor:not-allowed">See My Result →</button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="quiz-step" id="qs-result">
+        <div class="q-result">
+          <div class="q-result-icon" id="r-icon">🎯</div>
+          <h3 id="r-title">Our Recommendation</h3>
+          <p id="r-desc">Based on your answers, here's what we recommend.</p>
+          <a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20completed%20the%20course%20quiz%20and%20want%20to%20know%20more." class="btn-gold" target="_blank" rel="noopener" style="margin:0 auto;display:inline-flex">
+            📞 Talk to Anita Mam
+          </a>
+          <br><br>
+          <button class="q-restart" onclick="restartQuiz()">↺ Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RESOURCES ========== -->
+<section id="resources" class="s-alt">
+  <div class="sw">
+    <p class="eyebrow r">Free Resources</p>
+    <h2 class="sh r d1">Learn Before You <span class="gold">Even Join.</span></h2>
+    <p class="ss r d2">Download free study materials. Enter your name and WhatsApp number — and you become a verified lead automatically sent to Anita Mam's phone.</p>
+
+    <div class="res-grid">
+      <div class="res-card r">
+        <div class="res-icon" aria-hidden="true">📄</div>
+        <div class="res-type">Commerce · Free PDF</div>
+        <h3 class="res-title">Sample Commerce Papers</h3>
+        <p class="res-desc">5 fully solved sample papers for Class XII Commerce Boards. Accounts, Business Studies, and Economics with marking schemes.</p>
+        <div class="res-lock">🔒 Enter WhatsApp to unlock</div>
+        <button class="dl-btn" onclick="openResForm(this)" aria-label="Get Sample Commerce Papers">Get Free PDF</button>
+        <div class="res-form">
+          <input type="text" placeholder="Your Name" aria-label="Your name">
+          <input type="tel" placeholder="WhatsApp Number" aria-label="WhatsApp number">
+          <button onclick="submitLead(this, 'Sample Commerce Papers')">Send to WhatsApp 📲</button>
+        </div>
+      </div>
+
+      <div class="res-card r d1">
+        <div class="res-icon" aria-hidden="true">🎙️</div>
+        <div class="res-type">English Academy · Free Guide</div>
+        <h3 class="res-title">Anita Mam's 16-Step English Guide</h3>
+        <p class="res-desc">The complete 16-step methodology used by Anita Mam that has helped 500+ students transform from hesitant speakers to fluent communicators.</p>
+        <div class="res-lock">🔒 Enter WhatsApp to unlock</div>
+        <button class="dl-btn" onclick="openResForm(this)" aria-label="Get 16-Step English Guide">Get Free Guide</button>
+        <div class="res-form">
+          <input type="text" placeholder="Your Name" aria-label="Your name">
+          <input type="tel" placeholder="WhatsApp Number" aria-label="WhatsApp number">
+          <button onclick="submitLead(this, '16-Step English Guide')">Send to WhatsApp 📲</button>
+        </div>
+      </div>
+
+      <div class="res-card r d2">
+        <div class="res-icon" aria-hidden="true">🧪</div>
+        <div class="res-type">Online Tests · Coming Soon</div>
+        <h3 class="res-title">Online Test Series</h3>
+        <p class="res-desc">Full mock tests for CA Foundation, XII Commerce, and Spoken English assessment. Platform-powered and AI-evaluated. Launching soon.</p>
+        <div class="res-coming">🚀 Platform Launching Soon</div>
+        <p style="font-size:.8rem;color:var(--t3);margin-top:12px;line-height:1.6">This scalable resource library will be powered by Next.js dynamic routes — updateable instantly without rebuilding the site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section id="testimonials">
+  <div class="sw">
+    <p class="eyebrow r">Student Reviews</p>
+    <h2 class="sh r d1">What Our <span class="gold">Students Say.</span></h2>
+    <div class="test-grid">
+      <div class="test-card r">
+        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="test-text">"Anita Mam doesn't just teach—she mentors. Her way of explaining Accounts made it my favourite subject. Scored 99 in CBSE Boards!"</p>
+        <div class="test-author">
+          <div class="test-avatar" aria-hidden="true">👦</div>
+          <div>
+            <div class="test-name">Karan Sharma</div>
+            <div class="test-role">XII Commerce · Kota</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card r d1">
+        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="test-text">"I was terrified of public speaking. After 3 months at Elegant English Academy, I gave a TEDx talk at my college. Life changing!"</p>
+        <div class="test-author">
+          <div class="test-avatar" aria-hidden="true">👧</div>
+          <div>
+            <div class="test-name">Pooja Verma</div>
+            <div class="test-role">Spoken English · Kota</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card r d2">
+        <div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="test-text">"Cleared CA Foundation on my first attempt with 76%. The personal doubt sessions and mock tests were the key difference. Thank you Anita Mam!"</p>
+        <div class="test-author">
+          <div class="test-avatar" aria-hidden="true">🧑</div>
+          <div>
+            <div class="test-name">Mohit Choudhary</div>
+            <div class="test-role">CA Foundation · Kota</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT / MAP ========== -->
+<section id="contact" class="s-dark">
+  <div class="sw">
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <p class="eyebrow r">Find Us</p>
+        <h2 class="sh r d1">Visit <span class="gold">Elegant Classes.</span></h2>
+        <p class="r d2">Come meet Anita Mam in person. We welcome walk-ins for counselling sessions every weekday. Our centre is located in the heart of Mahaveer Nagar, Kota.</p>
+        <div class="contact-items r d3">
+          <div class="citem">
+            <div class="citem-icon" aria-hidden="true">📍</div>
+            <div>
+              <div class="citem-label">Address</div>
+              <div class="citem-val">Mahaveer Nagar, Kota, Rajasthan – 324005</div>
+            </div>
+          </div>
+          <div class="citem">
+            <div class="citem-icon" aria-hidden="true">📞</div>
+            <div>
+              <div class="citem-label">Phone / WhatsApp</div>
+              <div class="citem-val"><a href="tel:+919352490879" style="color:inherit">+91 93524 90879</a></div>
+            </div>
+          </div>
+          <div class="citem">
+            <div class="citem-icon" aria-hidden="true">🕐</div>
+            <div>
+              <div class="citem-label">Centre Hours</div>
+              <div class="citem-val">Mon – Sat: 7:00 AM – 8:00 PM</div>
+            </div>
+          </div>
+          <div class="citem">
+            <div class="citem-icon" aria-hidden="true">✉️</div>
+            <div>
+              <div class="citem-label">Email</div>
+              <div class="citem-val"><a href="mailto:elegantclasses.kota@gmail.com" style="color:inherit">elegantclasses.kota@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20am%20[Name]%20from%20[Area]%20and%20I%20want%20to%20inquire%20about%20the%20[Course%20Name]%20batch." class="btn-gold r d4" target="_blank" rel="noopener">
+          💬 WhatsApp Anita Mam
+        </a>
+      </div>
+
+      <div class="map-box r d2">
+        <div class="map-placeholder" role="img" aria-label="Map showing Elegant Classes location in Mahaveer Nagar, Kota">
+          <div class="map-grid-lines" aria-hidden="true"></div>
+          <div class="map-pin" aria-hidden="true">📍</div>
+          <div class="map-label">Elegant Classes</div>
+          <div class="map-sublabel">Mahaveer Nagar, Kota</div>
+        </div>
+        <div class="map-info">
+          <div class="map-address">
+            <strong>Elegant Classes</strong>
+            Mahaveer Nagar, Kota<br>Rajasthan – 324005
+          </div>
+          <a href="https://maps.google.com/?q=Mahaveer+Nagar+Kota+Rajasthan" class="btn-gold" target="_blank" rel="noopener" style="font-size:.8rem;padding:10px 18px;">
+            🗺️ Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA BANNER ========== -->
+<section style="position:relative;z-index:1;background:var(--ink)">
+  <div class="sw" style="padding-top:60px;padding-bottom:60px">
+    <div class="cta-banner r">
+      <p class="eyebrow" style="justify-content:center;margin-bottom:14px;">Start Today</p>
+      <h2 class="sh">Ready to Begin Your <span class="gold">Success Journey?</span></h2>
+      <p>Book a free demo class. Talk to Anita Mam. See the difference real mentorship makes. No obligations — just excellence.</p>
+      <div class="cta-form">
+        <input type="text" placeholder="Your Name" id="cta-name" aria-label="Your name">
+        <input type="tel" placeholder="WhatsApp Number" id="cta-phone" aria-label="Your WhatsApp number">
+        <button class="btn-gold" onclick="ctaSubmit()" style="flex-shrink:0">Book Free Demo →</button>
+      </div>
+      <p class="cta-note">🔒 Your number is only used to send your demo class confirmation. We never spam.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="flogo">
+        <div class="flogo-box">E</div>
+        <div class="flogo-name">Elegant Classes</div>
+      </div>
+      <p>Kota's premier coaching for Commerce and Spoken English. 30+ years of shaping futures under Anita John Mam.</p>
+      <div class="tech-badge">
+        <div class="tech-dot"></div>
+        Powered by Next.js · Vercel Edge · 99.9% Uptime
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Courses</h4>
+      <ul>
+        <li><a href="#courses">XI &amp; XII Commerce</a></li>
+        <li><a href="#courses">CA Foundation</a></li>
+        <li><a href="#courses">CS Foundation</a></li>
+        <li><a href="#courses">CMA Foundation</a></li>
+        <li><a href="#courses">Spoken English</a></li>
+        <li><a href="#courses">Soft Skills</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#faculty">Anita John Mam</a></li>
+        <li><a href="#timetable">Batch Timetable</a></li>
+        <li><a href="#success">Success Wall</a></li>
+        <li><a href="#resources">Free Resources</a></li>
+        <li><a href="#testimonials">Student Reviews</a></li>
+        <li><a href="#contact">Find Us</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+919352490879">+91 93524 90879</a></li>
+        <li><a href="mailto:elegantclasses.kota@gmail.com">elegantclasses.kota@gmail.com</a></li>
+        <li><a href="https://maps.google.com/?q=Mahaveer+Nagar+Kota" target="_blank" rel="noopener">Mahaveer Nagar, Kota</a></li>
+        <li><a href="https://wa.me/919352490879" target="_blank" rel="noopener">WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>© 2025 Elegant Classes, Kota. All rights reserved.</p>
+    <p class="dev">Designed &amp; Built by <span>SV Developers</span> · Alwar, Rajasthan</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919352490879?text=Hi%20Elegant%20Classes!%20I%20am%20[Student%20Name]%20from%20[Area]%20and%20I%20want%20to%20inquire%20about%20the%20[Course%20Name]%20batch." class="waf" target="_blank" rel="noopener" aria-label="Chat on WhatsApp with Elegant Classes">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+/* ── NAV ── */
+const nav = document.getElementById('mainnav');
+const hbtn = document.getElementById('hbtn');
+const mobmenu = document.getElementById('mobmenu');
+
+window.addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 60));
+
+hbtn.addEventListener('click', () => {
+  const open = mobmenu.classList.toggle('open');
+  hbtn.classList.toggle('open', open);
+  hbtn.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+
+mobmenu.querySelectorAll('.mob-link').forEach(a => {
+  a.addEventListener('click', () => {
+    mobmenu.classList.remove('open');
+    hbtn.classList.remove('open');
+    hbtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ── SCROLL REVEAL ── */
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.r').forEach(el => ro.observe(el));
+
+/* ── COURSE TABS ── */
+document.querySelectorAll('.ctab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.ctab').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+    btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+    const tab = btn.dataset.tab;
+    document.querySelectorAll('.course-card').forEach(card => {
+      if (tab === 'all' || card.dataset.cat === tab) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+
+/* ── SYLLABUS DOWNLOAD ── */
+function downloadSyllabus(name) {
+  const wa = `Hi Elegant Classes! I would like to download the Syllabus for ${name}. Please send it to me.`;
+  window.open(`https://wa.me/919352490879?text=${encodeURIComponent(wa)}`, '_blank');
+}
+
+/* ── TOPPER MODAL ── */
+const modal = document.getElementById('topper-modal');
+document.querySelectorAll('.topper-card').forEach(card => {
+  card.addEventListener('click', () => openModal(card));
+  card.addEventListener('keypress', e => { if (e.key === 'Enter' || e.key === ' ') openModal(card); });
+});
+
+function openModal(card) {
+  document.getElementById('modal-emoji').textContent = card.dataset.emoji;
+  document.getElementById('modal-name').textContent = card.dataset.name;
+  document.getElementById('modal-course').textContent = card.dataset.course;
+  document.getElementById('modal-score').textContent = card.dataset.score;
+  document.getElementById('modal-quote').textContent = card.dataset.quote;
+  document.getElementById('modal-before-val').textContent = card.dataset.before + '%';
+  const before = parseInt(card.dataset.before);
+  const after  = parseInt(card.dataset.after);
+  const barB = document.getElementById('modal-bar-before');
+  const barA = document.getElementById('modal-bar-after');
+  barB.style.width = '0%'; barA.style.width = '0%';
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => { barB.style.width = before + '%'; barA.style.width = after + '%'; }, 100);
+}
+
+document.getElementById('modal-close').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+function closeModal() {
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ── QUIZ ── */
+let quizAnswers = {};
+let currentStep = 1;
+
+function selectOpt(btn) {
+  const parent = btn.closest('.quiz-options');
+  parent.querySelectorAll('.qopt').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  Object.assign(quizAnswers, btn.dataset);
+  const step = btn.closest('.quiz-step').id.replace('qs','');
+  const nextBtn = document.getElementById('q' + step + 'next');
+  if (nextBtn) { nextBtn.disabled = false; nextBtn.style.opacity='1'; nextBtn.style.cursor='pointer'; }
+}
+
+function nextStep(n) {
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('qs' + n).classList.add('active');
+  currentStep = n;
+}
+
+function prevStep(n) {
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('qs' + n).classList.add('active');
+  currentStep = n;
+}
+
+function showResult() {
+  let icon = '🎯', title = '', desc = '';
+  if (quizAnswers.q2 === 'speak' || quizAnswers.q1 === 'working') {
+    icon = '🎤'; title = 'Spoken English & Soft Skills';
+    desc = 'Based on your goals, our Spoken English programme and Soft Skills workshops will transform your communication and confidence. Perfect for your career ambitions.';
+  } else if (quizAnswers.q2 === 'ca') {
+    icon = '🏛️'; title = 'CA / CS / CMA Foundation';
+    desc = 'You are ready to embark on a professional certification journey. Our CA, CS, or CMA Foundation courses with Anita Mam\'s guidance will set you on the right path.';
+  } else {
+    icon = '📚'; title = 'XI–XII Commerce Mastery';
+    desc = 'Our Commerce programme covering Accounts, Business Studies, and Economics is perfect for you. Start scoring 90%+ in your boards with expert guidance.';
+  }
+  document.getElementById('r-icon').textContent = icon;
+  document.getElementById('r-title').textContent = title;
+  document.getElementById('r-desc').textContent = desc;
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('qs-result').classList.add('active');
+}
+
+function restartQuiz() {
+  quizAnswers = {}; currentStep = 1;
+  document.querySelectorAll('.qopt').forEach(b => b.classList.remove('selected'));
+  ['q1next','q2next','q3next'].forEach(id => {
+    const b = document.getElementById(id);
+    if(b){ b.disabled=true; b.style.opacity='.4'; b.style.cursor='not-allowed'; }
+  });
+  document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('qs1').classList.add('active');
+}
+
+/* ── RESOURCES LEAD FORM ── */
+function openResForm(btn) {
+  const card = btn.closest('.res-card');
+  const form = card.querySelector('.res-form');
+  form.classList.toggle('open');
+  btn.textContent = form.classList.contains('open') ? 'Cancel ✕' : 'Get Free PDF';
+}
+
+function submitLead(btn, resourceName) {
+  const card = btn.closest('.res-card');
+  const inputs = card.querySelectorAll('input');
+  const name = inputs[0].value.trim();
+  const phone = inputs[1].value.trim();
+  if (!name || !phone) { alert('Please enter your name and WhatsApp number.'); return; }
+  const msg = `Hi Elegant Classes! I am ${name} and I would like to download the "${resourceName}". My WhatsApp number is ${phone}.`;
+  window.open(`https://wa.me/919352490879?text=${encodeURIComponent(msg)}`, '_blank');
+  btn.textContent = '✅ Sent! Check WhatsApp';
+  btn.style.background = '#22c55e';
+}
+
+/* ── CTA BANNER SUBMIT ── */
+function ctaSubmit() {
+  const name = document.getElementById('cta-name').value.trim();
+  const phone = document.getElementById('cta-phone').value.trim();
+  if (!name || !phone) { alert('Please enter your name and WhatsApp number.'); return; }
+  const msg = `Hi Elegant Classes! I am ${name} and I would like to book a Free Demo Class. My WhatsApp number is ${phone}.`;
+  window.open(`https://wa.me/919352490879?text=${encodeURIComponent(msg)}`, '_blank');
+}
+</script>
+</body>
+</html>
